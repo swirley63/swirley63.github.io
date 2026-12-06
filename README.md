@@ -1,6 +1,6 @@
-# Robert P. Lawson — Portfolio Site
+# Robert Lawson — Portfolio Site
 
-A lightweight, responsive portfolio for GitHub Pages. The site is plain HTML and CSS; no build step or JavaScript dependencies are required.
+A lightweight, responsive portfolio for GitHub Pages. The site is plain HTML and CSS with a dark theme by default; no build step or JavaScript dependencies are required.
 
 ## Local preview
 
@@ -14,6 +14,6 @@ Then open <http://localhost:8000>.
 
 ## GitHub Pages deployment
 
-For the profile URL `https://swirley63.github.io`, create a public repository named `swirley63.github.io`, put `index.html` at the repository root, and enable Pages in **Settings → Pages → Deploy from a branch → main → /(root)**. GitHub will publish the site at that URL after its Pages build completes.
+The live site is <https://swirley63.github.io>, deployed from the `main` branch at the repository root.
 
-The public draft intentionally omits the resume's phone number, email address, and PDF download. Add those only if Robert wants them publicly indexed.
+The public site displays `rob.lawson@lawsonfamily.app` as the contact address. The phone number and original resume PDF are not included in the repository.
